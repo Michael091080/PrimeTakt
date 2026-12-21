@@ -1,0 +1,27 @@
+PrimeTakt – Publication Timestamp Record
+
+Author: Michael Hellig
+Project: PrimeTakt
+Script: primzahlvierlinge_analyse.py
+Version: 1.0
+
+Record date: 2026-12-21
+Time zone: Europe/Berlin
+
+Cryptographic verification
+
+SHA-256 of the original Python script:
+[77101623e1d84d47d90a9cb8c1beac7cfb9b69a12d9ca41c698522b44de976e9]
+
+GitHub repository:
+https://github.com/Michael091080/PrimeTakt
+
+Full Git commit hash:
+[FULL COMMIT HASH HIER EINFÜGEN]
+
+Purpose
+
+This record documents the identified project version and its cryptographic file fingerprint for later verification.
+
+Copyright © 2026 Michael Hellig
+All Rights Reserved.
