@@ -17,7 +17,7 @@ GitHub repository:
 https://github.com/Michael091080/PrimeTakt
 
 Full Git commit hash:
-[FULL COMMIT HASH HIER EINFÜGEN]
+[178a4623d154de528b42560ee89495eef4c2ac1206bcbce4c9535d65809ac36b]
 
 Purpose
 
