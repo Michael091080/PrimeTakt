@@ -11,13 +11,13 @@ Time zone: Europe/Berlin
 Cryptographic verification
 
 SHA-256 of the original Python script:
-[77101623e1d84d47d90a9cb8c1beac7cfb9b69a12d9ca41c698522b44de976e9]
+77101623e1d84d47d90a9cb8c1beac7cfb9b69a12d9ca41c698522b44de976e9
 
 GitHub repository:
 https://github.com/Michael091080/PrimeTakt
 
 Full Git commit hash:
-[178a4623d154de528b42560ee89495eef4c2ac1206bcbce4c9535d65809ac36b]
+178a4623d154de528b42560ee89495eef4c2ac1206bcbce4c9535d65809ac36b
 
 Purpose
 
